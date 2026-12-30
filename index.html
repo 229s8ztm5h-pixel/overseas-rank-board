@@ -182,7 +182,7 @@ function render(){
   });
   table.appendChild(tbody);wrap.appendChild(table);box.appendChild(wrap);
   note.textContent=isIos
-    ? '口径说明：本表采用 Apple App Store 官方公开 Top Grossing（'+chart.ios_cat+'，genre '+chart.ios_genre+'）同源数据；「应用总榜」为该地区 App Store 全品类「应用（非游戏）」畅销榜名次，按官方全品类 Top100 剔除游戏后重排，与点点「应用：N名」同口径（Apple RSS 仅公开 Top100，榜外显示「Top100外」）；榜单日期按官方更新时间折算北京时间。新阅系以发行商含 NEW READING / GoodNovel 判定，短剧 App 按娱乐榜短剧产品名单匹配。未做估算或编造。'
+    ? '口径说明：本表采用 Apple App Store 官方公开 Top Grossing（'+chart.ios_cat+'，genre '+chart.ios_genre+'）同源数据；「应用总榜」为该地区 App Store 全品类「应用（非游戏）」畅销榜名次，按官方全品类 Top100 剔除游戏后重排（与点点「应用：N名」同定义，但 Apple RSS 仅公开全品类 Top100，剔游戏后美区仅约 69 个，超出部分显示「Top100外」；点点扩展名次不在本表内，未估算或编造）；前段名次与点点可能相差 1–3 位，源于抓取时点不同。榜单日期按官方更新时间折算北京时间。新阅系以发行商含 NEW READING / GoodNovel 判定，短剧 App 按娱乐榜短剧产品名单匹配。'
     : '口径说明：本表采用点点数据 Google Play「'+chart.dd_cat+'」分类畅销榜（market_id=11、genre_id='+chart.dd_genre+'、rank_type=1、brand_id=2，Google 口径）；「应用总榜」取点点返回的 Google Play 全品类总榜名次（total_ranking）；新阅系以发行商含 NEW READING / GoodNovel 判定，短剧 App 按娱乐榜短剧产品名单匹配；榜单日期按点点更新时间折算北京时间。未做估算或编造。';
 }
 init();
